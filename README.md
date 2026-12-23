@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, I'm NodeFox 🦊
 
-<!--
-**songxiaoxu3m-cmd/songxiaoxu3m-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm starting this GitHub as a public log of my Web3 testnet journey — not for hype, but to document what I actually test, verify, and learn along the way.
 
-Here are some ideas to get you started:
+Right now I'm watching early-stage networks and infrastructure projects including Orbinum Network, Asentum, Quip Network, IceRoot, Ghostdrive, Teneo, and Push Chain. My approach is simple:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Verify every campaign and task against the project's official site first
+- Test on testnet before touching anything on mainnet
+- Track faucets, cooldowns, points, and transactions instead of guessing
+- Skip tasks that require real-asset deposits, unclear token approvals, or spammy social actions
+- Write down what worked, what failed, and what is still pending
+
+Web3 moves fast, and a lot of noise moves with it. I'd rather build a clean record: one verified test, one honest note, and one block at a time.
+
+Currently exploring: blockchain infrastructure, DeFi mechanics, validator/testnet participation, and onchain tooling.
